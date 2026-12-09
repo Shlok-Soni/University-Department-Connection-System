@@ -18,9 +18,9 @@ The University Department Connection System is a console-based application devel
 4. **DFS:** Traverses the graph using Recursion.
 
 ## Technologies Used
-- Programming Language: C
-- Compiler: GCC
-- IDE: Visual Studio Code
+- C Language
+- GCC Compiler
+- Visual Studio Code
 
 ## How to Run
 
